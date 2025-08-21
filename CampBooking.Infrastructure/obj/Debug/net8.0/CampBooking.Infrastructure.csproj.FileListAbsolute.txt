@@ -1,0 +1,17 @@
+C:\Users\tseposambo\source\repos\Practise languages\CampBooking\CampBooking.Infrastructure\bin\Debug\net8.0\CampBooking.Infrastructure.deps.json
+C:\Users\tseposambo\source\repos\Practise languages\CampBooking\CampBooking.Infrastructure\bin\Debug\net8.0\CampBooking.Infrastructure.runtimeconfig.json
+C:\Users\tseposambo\source\repos\Practise languages\CampBooking\CampBooking.Infrastructure\bin\Debug\net8.0\CampBooking.Infrastructure.dll
+C:\Users\tseposambo\source\repos\Practise languages\CampBooking\CampBooking.Infrastructure\bin\Debug\net8.0\CampBooking.Infrastructure.pdb
+C:\Users\tseposambo\source\repos\Practise languages\CampBooking\CampBooking.Infrastructure\bin\Debug\net8.0\CampBooking.Domain.dll
+C:\Users\tseposambo\source\repos\Practise languages\CampBooking\CampBooking.Infrastructure\bin\Debug\net8.0\CampBooking.Domain.pdb
+C:\Users\tseposambo\source\repos\Practise languages\CampBooking\CampBooking.Infrastructure\obj\Debug\net8.0\CampBooking.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\tseposambo\source\repos\Practise languages\CampBooking\CampBooking.Infrastructure\obj\Debug\net8.0\CampBooking.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tseposambo\source\repos\Practise languages\CampBooking\CampBooking.Infrastructure\obj\Debug\net8.0\CampBooking.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\tseposambo\source\repos\Practise languages\CampBooking\CampBooking.Infrastructure\obj\Debug\net8.0\CampBooking.Infrastructure.AssemblyInfo.cs
+C:\Users\tseposambo\source\repos\Practise languages\CampBooking\CampBooking.Infrastructure\obj\Debug\net8.0\CampBooking.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\tseposambo\source\repos\Practise languages\CampBooking\CampBooking.Infrastructure\obj\Debug\net8.0\CampBook.63500962.Up2Date
+C:\Users\tseposambo\source\repos\Practise languages\CampBooking\CampBooking.Infrastructure\obj\Debug\net8.0\CampBooking.Infrastructure.dll
+C:\Users\tseposambo\source\repos\Practise languages\CampBooking\CampBooking.Infrastructure\obj\Debug\net8.0\refint\CampBooking.Infrastructure.dll
+C:\Users\tseposambo\source\repos\Practise languages\CampBooking\CampBooking.Infrastructure\obj\Debug\net8.0\CampBooking.Infrastructure.pdb
+C:\Users\tseposambo\source\repos\Practise languages\CampBooking\CampBooking.Infrastructure\obj\Debug\net8.0\CampBooking.Infrastructure.genruntimeconfig.cache
+C:\Users\tseposambo\source\repos\Practise languages\CampBooking\CampBooking.Infrastructure\obj\Debug\net8.0\ref\CampBooking.Infrastructure.dll

@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tseposambo\\source\\repos\\Practise languages\\CampBooking\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C77CF589-A6A5-4626-8162-5D44017A5E93}|CampBooking.Infrastructure\\CampBooking.Infrastructure.csproj|c:\\users\\tseposambo\\source\\repos\\practise languages\\campbooking\\campbooking.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C77CF589-A6A5-4626-8162-5D44017A5E93}|CampBooking.Infrastructure\\CampBooking.Infrastructure.csproj|solutionrelative:campbooking.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BEB1002-198C-40C7-BCCA-26FF9AF35C48}|CampBooking.Tests\\CampBooking.Tests.csproj|c:\\users\\tseposambo\\source\\repos\\practise languages\\campbooking\\campbooking.tests\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BEB1002-198C-40C7-BCCA-26FF9AF35C48}|CampBooking.Tests\\CampBooking.Tests.csproj|solutionrelative:campbooking.tests\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{134C0BC8-D2BF-4791-9B4A-DBC4237340BA}|CampBooking.Domain\\CampBooking.Domain.csproj|c:\\users\\tseposambo\\source\\repos\\practise languages\\campbooking\\campbooking.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{134C0BC8-D2BF-4791-9B4A-DBC4237340BA}|CampBooking.Domain\\CampBooking.Domain.csproj|solutionrelative:campbooking.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{444927AF-A188-4355-9412-E50B078D37E7}|CampBooking.Application\\CampBooking.Application.csproj|c:\\users\\tseposambo\\source\\repos\\practise languages\\campbooking\\campbooking.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{444927AF-A188-4355-9412-E50B078D37E7}|CampBooking.Application\\CampBooking.Application.csproj|solutionrelative:campbooking.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\tseposambo\\source\\repos\\Practise languages\\CampBooking\\CampBooking.Tests\\Class1.cs",
+              "RelativeDocumentMoniker": "CampBooking.Tests\\Class1.cs",
+              "ToolTip": "C:\\Users\\tseposambo\\source\\repos\\Practise languages\\CampBooking\\CampBooking.Tests\\Class1.cs",
+              "RelativeToolTip": "CampBooking.Tests\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T07:50:50.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\tseposambo\\source\\repos\\Practise languages\\CampBooking\\CampBooking.Infrastructure\\Class1.cs",
+              "RelativeDocumentMoniker": "CampBooking.Infrastructure\\Class1.cs",
+              "ToolTip": "C:\\Users\\tseposambo\\source\\repos\\Practise languages\\CampBooking\\CampBooking.Infrastructure\\Class1.cs",
+              "RelativeToolTip": "CampBooking.Infrastructure\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T07:50:30.993Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\tseposambo\\source\\repos\\Practise languages\\CampBooking\\CampBooking.Domain\\Class1.cs",
+              "RelativeDocumentMoniker": "CampBooking.Domain\\Class1.cs",
+              "ToolTip": "C:\\Users\\tseposambo\\source\\repos\\Practise languages\\CampBooking\\CampBooking.Domain\\Class1.cs",
+              "RelativeToolTip": "CampBooking.Domain\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T07:49:26.568Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\tseposambo\\source\\repos\\Practise languages\\CampBooking\\CampBooking.Application\\Class1.cs",
+              "RelativeDocumentMoniker": "CampBooking.Application\\Class1.cs",
+              "ToolTip": "C:\\Users\\tseposambo\\source\\repos\\Practise languages\\CampBooking\\CampBooking.Application\\Class1.cs",
+              "RelativeToolTip": "CampBooking.Application\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T07:48:53.637Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

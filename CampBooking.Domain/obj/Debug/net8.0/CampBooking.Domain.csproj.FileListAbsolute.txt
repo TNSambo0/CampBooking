@@ -1,0 +1,12 @@
+C:\Users\tseposambo\source\repos\Practise languages\CampBooking\CampBooking.Domain\bin\Debug\net8.0\CampBooking.Domain.deps.json
+C:\Users\tseposambo\source\repos\Practise languages\CampBooking\CampBooking.Domain\bin\Debug\net8.0\CampBooking.Domain.dll
+C:\Users\tseposambo\source\repos\Practise languages\CampBooking\CampBooking.Domain\bin\Debug\net8.0\CampBooking.Domain.pdb
+C:\Users\tseposambo\source\repos\Practise languages\CampBooking\CampBooking.Domain\obj\Debug\net8.0\CampBooking.Domain.csproj.AssemblyReference.cache
+C:\Users\tseposambo\source\repos\Practise languages\CampBooking\CampBooking.Domain\obj\Debug\net8.0\CampBooking.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tseposambo\source\repos\Practise languages\CampBooking\CampBooking.Domain\obj\Debug\net8.0\CampBooking.Domain.AssemblyInfoInputs.cache
+C:\Users\tseposambo\source\repos\Practise languages\CampBooking\CampBooking.Domain\obj\Debug\net8.0\CampBooking.Domain.AssemblyInfo.cs
+C:\Users\tseposambo\source\repos\Practise languages\CampBooking\CampBooking.Domain\obj\Debug\net8.0\CampBooking.Domain.csproj.CoreCompileInputs.cache
+C:\Users\tseposambo\source\repos\Practise languages\CampBooking\CampBooking.Domain\obj\Debug\net8.0\CampBooking.Domain.dll
+C:\Users\tseposambo\source\repos\Practise languages\CampBooking\CampBooking.Domain\obj\Debug\net8.0\refint\CampBooking.Domain.dll
+C:\Users\tseposambo\source\repos\Practise languages\CampBooking\CampBooking.Domain\obj\Debug\net8.0\CampBooking.Domain.pdb
+C:\Users\tseposambo\source\repos\Practise languages\CampBooking\CampBooking.Domain\obj\Debug\net8.0\ref\CampBooking.Domain.dll
